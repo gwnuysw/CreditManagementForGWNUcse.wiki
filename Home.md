@@ -8,6 +8,10 @@ Welcome to the CreditManagementForGWNUcse wiki!
 
 - 이석원
 - 김선민
-- 박태규
+- **박태규**
 - 이호영
 - 이지현
+
+_MarkDown_작성법
+
+[https://gist.github.com/ihoneymon/652be052a0727ad59601](https://gist.github.com/ihoneymon/652be052a0727ad59601)
