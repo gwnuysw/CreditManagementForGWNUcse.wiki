@@ -17,3 +17,7 @@ Welcome to the CreditManagementForGWNUcse wiki!
 위키 페이지 작성할때 참고용으로 올려 놓습니다.
 
 [https://gist.github.com/ihoneymon/652be052a0727ad59601](https://gist.github.com/ihoneymon/652be052a0727ad59601)
+
+# github 참고자료
+
+[https://backlog.com/git-tutorial/kr/stepup/stepup6_2.html](https://backlog.com/git-tutorial/kr/stepup/stepup6_2.html)
