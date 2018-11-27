@@ -52,9 +52,11 @@ create table course(
  );
 
 create table signuped(
- studentid int,
- coursecode varchar(10),
- PRIMARY KEY (studentid, coursecode),
- FOREIGN KEY(coursecode) REFERENCES course(coursecode)
- );
+  studentid int,
+  coursecode varchar(10),
+  period varchar(10),
+  primary key(studentid, coursecode, period),
+  foreign key(coursecode, period) references course(coursecode, period)
+);
+
 ```
